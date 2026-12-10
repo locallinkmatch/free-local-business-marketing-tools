@@ -1,4 +1,4 @@
-# Awesome Local Business Marketing [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Free Local Business Marketing Tools
 
 > Free tools, guides, templates and data for marketing a local business: Google Business Profile, local SEO, reviews, partnerships with nearby businesses, and more.
 
