@@ -79,7 +79,7 @@ Everything here is free or has a free plan you can actually use. Paid-only tools
 ## Partnerships and Co-Marketing
 
 - [Chamber of Commerce Directory](https://www.uschamber.com/co/chambers) - Find the local chamber of commerce in US cities, a common first stop for meeting nearby business owners.
-- [Local partnership playbook](https://github.com/locallinkmatch/local-partnership-playbook) - Free guide to finding, approaching and working with complementary local businesses. Run by the maintainers of this list.
+- [Local partnership playbook](https://github.com/locallinkmatch/local-business-partnership-playbook) - Free guide to finding, approaching and working with complementary local businesses. Run by the maintainers of this list.
 - [LocalLinkMatch](https://locallinkmatch.com/) - Matches a local business with nearby complementary ones, by service and location, to work on co-written articles, expert quotes and links. Free preview of matches; paid per website. Run by the maintainers of this list.
 - [Overpass turbo](https://overpass-turbo.eu/) - Query OpenStreetMap for every business of a type in an area, a free way to build a list of possible partners.
 - [Shop Small](https://www.americanexpress.com/en-us/benefits/shop-small/) - Free Small Business Saturday materials and a map that neighbouring US businesses can promote together.
