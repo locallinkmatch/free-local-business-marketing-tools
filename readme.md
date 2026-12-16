@@ -103,6 +103,7 @@ Everything here is free or has a free plan you can actually use. Paid-only tools
 ## Email and Social
 
 - [Buffer](https://buffer.com/pricing) - Social post scheduling with a free plan for a few channels.
+- [FairValid](https://fairvalid.com) - Checks supplied email lists before marketing sends, with 300 monthly free credits shared with FairMatch and an account required.
 - [Mailchimp](https://mailchimp.com/pricing/marketing/) - Email marketing with a small free plan.
 - [MailerLite](https://www.mailerlite.com/pricing) - Email marketing with a free plan for small lists.
 - [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) - Free scheduling and inbox for Facebook and Instagram.
